@@ -37,3 +37,5 @@ Status is updated from the current source and verification results. `Implemented
 - Firmware OTA and cloud polling require `WIFI_SSID`, `WIFI_PASSWORD`, `DEVICE_ID`, one-time `DEVICE_TOKEN`, `SERVER_URL` and a valid `CLOUD_ROOT_CA` in ignored `secrets.h`. There is no sensor hardware in this repository; temperature/humidity are not reported as real readings.
 - Rollback depends on the bootloader actually built with `CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE`; the source requests this and only marks an image valid after startup self-check, but the toolchain/hardware build must confirm it.
 - Firmware signing/secure boot, BLE pairing encryption, device-provisioning automation, full account recovery, robust persistent command replay defence, and full UI automation tests are still absent.
+
+[ภาษาไทย](./IMPLEMENTATION_STATUS.th.md)
