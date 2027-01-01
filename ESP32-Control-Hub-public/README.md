@@ -1,5 +1,7 @@
 # ESP32 Control Hub
 
+<p align="center"><strong>Language:</strong> <strong>English</strong> · <a href="README.th.md">ภาษาไทย</a></p>
+
 <p align="center">
   <strong>ระบบควบคุม ESP32 ผ่าน Android, BLE, LAN และ Cloudflare</strong><br />
   Native Android + ESP32 firmware + Cloudflare backend
