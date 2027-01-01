@@ -23,3 +23,5 @@ Push a semantic version tag such as `v1.2.3`. The Release workflow compiles the 
 ## Recovery and limits
 
 If OTA fails before selecting the new slot, the current application continues to run. If the new image crashes before marking itself valid and rollback support is active, the ESP-IDF bootloader returns to the prior slot. If rollback is not active in the actual bootloader, recovery requires USB flashing. OTA does not repair a wrong partition table, erased NVS, a bad device credential, or a missing TLS CA.
+
+[ภาษาไทย](./OTA_UPDATE.th.md)
