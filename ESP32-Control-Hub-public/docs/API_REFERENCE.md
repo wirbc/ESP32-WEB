@@ -20,3 +20,5 @@ Gateway requests require `X-Device-ID` and `X-Device-Token`. Endpoints include `
 ## Release administration
 
 `POST /api/admin/firmware` and `/api/admin/app` require `X-Release-Token`, sourced only from Worker secret `RELEASE_TOKEN`. Firmware is restricted to the known `esp32dev` target and OTA slot capacity; APK metadata includes package/version-specific checks performed by Android. Error responses do not return release credentials.
+
+[ภาษาไทย](./API_REFERENCE.th.md)
