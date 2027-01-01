@@ -16,3 +16,5 @@ Local endpoints: `GET /health` (public minimal status), `GET /status`, `GET /tel
 Cloud gateway: `POST /api/device/heartbeat`, `GET /api/device/commands`, `POST /api/device/commands/:id/result`, `POST /api/device/telemetry`. All require both `X-Device-ID` and that device's `X-Device-Token`. Firmware polls with bounded backoff; Cloudflare leases delivered commands for one minute before retry.
 
 Telemetry currently sends device ID, firmware version, uptime seconds, Wi-Fi RSSI, free heap and LED/relay state. Temperature/humidity require external sensors and are not fabricated by firmware.
+
+[ภาษาไทย](./ESP32_PROTOCOL.th.md)
