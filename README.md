@@ -1,5 +1,7 @@
 # ESP32 Control Hub
 
+<p align="center"><strong>Language:</strong> <strong>English</strong> · <a href="README.th.md">ภาษาไทย</a></p>
+
 <p align="center">
   <strong>ควบคุม ESP32 ผ่าน Android, Web และ Cloudflare</strong><br />
   A connected control hub for ESP32 devices.
