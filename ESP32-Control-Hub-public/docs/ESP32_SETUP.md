@@ -16,3 +16,5 @@ Create the ignored `esp32/firmware/src/secrets.h`:
 Keep actual credentials out of Git. Build with `pio run -d esp32/firmware`; first flash the board over USB with `pio run -d esp32/firmware -t upload`, because OTA cannot replace an old partition map. Use serial monitor at 115200 baud. Firmware reports uptime, Wi-Fi RSSI, free heap, GPIO states and firmware version; it does not claim temperature/humidity unless a sensor is added.
 
 The local HTTP interface is cleartext and should stay on a trusted LAN. Cloud requests use HTTPS and fail closed when CA configuration is absent. Check [OTA_UPDATE.md](OTA_UPDATE.md) before allowing an OTA deployment.
+
+[ภาษาไทย](./ESP32_SETUP.th.md)
