@@ -9,3 +9,5 @@
 - SQL is parameterized, API bodies are size capped and GPIO/PWM/servo commands are validated in both Worker and firmware. Auth attempts are throttled to ten per email per ten minutes. Telemetry keeps at most 500 samples per device.
 - CORS defaults to `null`. Firmware cloud traffic is HTTPS; direct LAN HTTP remains cleartext protected by a device token and should only be used on a trusted network. BLE does not yet have pairing/encryption.
 - GPIO command deduplication is a 16-entry RAM window and is lost on reboot. No device secrets, signing keys or `.env` files are tracked; `scripts/secret_audit.py` scans tracked files and Git history.
+
+[ภาษาไทย](./SECURITY.th.md)
