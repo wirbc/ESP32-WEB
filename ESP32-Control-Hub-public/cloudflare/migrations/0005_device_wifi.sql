@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS device_wifi (
+  device_id TEXT PRIMARY KEY REFERENCES devices(id) ON DELETE CASCADE,
+  password TEXT NOT NULL
+);

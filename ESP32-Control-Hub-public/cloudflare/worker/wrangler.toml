@@ -1,0 +1,13 @@
+name = "esp32-control-hub-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-09"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "esp32-control-hub"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "../migrations"
+
+[vars]
+APP_VERSION = "1.0.0"
+
